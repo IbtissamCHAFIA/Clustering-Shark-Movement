@@ -1,0 +1,12 @@
+choice,graphs,sharks,K,ARI,sizes,one_shark_clusters,outliers
+"paper settings (60 min, half-days)",6181,29,6,1.0,"[12, 8, 6, 1, 1, 1]","['T01F', 'T08F', 'T11F']","['T01F', 'T08F', 'T11F']"
+short gaps counted as 1 min,6181,29,6,1.0,"[12, 8, 6, 1, 1, 1]","['T01F', 'T08F', 'T11F']","['T01F', 'T08F', 'T11F']"
+threshold 30 min,5724,29,6,0.569,"[9, 9, 6, 3, 1, 1]","['T01F', 'T11F']","['T01F', 'T08F', 'T11F']"
+threshold 45 min,5880,29,6,0.71,"[9, 9, 8, 1, 1, 1]","['T01F', 'T08F', 'T11F']","['T01F', 'T08F', 'T11F']"
+threshold 90 min,6774,29,6,0.613,"[12, 7, 4, 4, 1, 1]","['T01F', 'T11F']","['T01F', 'T11F']"
+threshold 120 min,6940,29,6,0.613,"[12, 7, 4, 4, 1, 1]","['T01F', 'T11F']",['T01F']
+24-hour windows,4786,29,6,0.883,"[12, 6, 5, 4, 1, 1]","['T01F', 'T11F']","['T01F', 'T08F', 'T11F']"
+without structure features,6181,29,6,0.468,"[9, 6, 5, 4, 4, 1]",['T01F'],"['T01F', 'T08F', 'T11F']"
+without depth features,6181,29,6,0.918,"[12, 7, 7, 1, 1, 1]","['T01F', 'T08F', 'T11F']","['T01F', 'T08F', 'T11F']"
+space features only,6181,29,6,0.523,"[7, 7, 5, 5, 4, 1]",['T11F'],"['T01F', 'T11F']"
+without sharks < 10 graphs,6175,27,4,1.0,"[12, 8, 6, 1]",['T01F'],['T01F']

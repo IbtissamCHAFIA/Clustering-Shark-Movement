@@ -1,0 +1,16 @@
+bootstrap,K,stability_mean,stability_p5,resamples,selected_K
+7-day blocks,2,0.608,0.409,200,6
+7-day blocks,3,0.66,0.414,200,6
+7-day blocks,4,0.667,0.384,200,6
+7-day blocks,5,0.689,0.364,200,6
+7-day blocks,6,0.679,0.387,200,6
+30-day blocks,2,0.617,0.409,200,6
+30-day blocks,3,0.653,0.414,200,6
+30-day blocks,4,0.664,0.364,200,6
+30-day blocks,5,0.671,0.348,200,6
+30-day blocks,6,0.659,0.364,200,6
+"single graphs, without sharks < 10 graphs",2,0.838,0.59,200,4
+"single graphs, without sharks < 10 graphs",3,0.675,0.418,200,4
+"single graphs, without sharks < 10 graphs",4,0.744,0.399,200,4
+"single graphs, without sharks < 10 graphs",5,0.529,0.353,200,4
+"single graphs, without sharks < 10 graphs",6,0.635,0.365,200,4

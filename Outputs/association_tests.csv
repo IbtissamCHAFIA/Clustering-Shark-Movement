@@ -1,0 +1,5 @@
+variable,test,statistic,p,effect,effect_size
+species,chi-square permutation,7.58,0.03,Cramér's V,0.54
+sex,chi-square permutation,4.87,0.11,Cramér's V,0.43
+release_site,chi-square permutation,25.37,0.04,Cramér's V,0.7
+length_cm,Kruskal-Wallis,6.58,0.04,epsilon squared,0.26
